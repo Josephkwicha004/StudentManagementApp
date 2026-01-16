@@ -1,0 +1,10 @@
+<resources>
+    <color name="sky_blue">#2196F3</color>
+    <color name="sky_blue_dark">#1976D2</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="background_light">#F3F7FF</color>
+    <color name="gray_text">#607D8B</color>
+    <color name="success_green">#2E7D32</color>
+    <color name="danger_red">#D32F2F</color>
+</resources>

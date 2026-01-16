@@ -1,0 +1,30 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.studentmanager">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Student Manager"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/Theme.StudentManager">
+
+        <!-- Launcher activity must be exported -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- Other activities without intent filters -->
+        <activity
+            android:name=".AddEditStudentActivity"
+            android:exported="false"/>
+        <activity
+            android:name=".StudentListActivity"
+            android:exported="false"/>
+    </application>
+
+</manifest>
